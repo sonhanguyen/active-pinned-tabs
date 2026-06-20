@@ -14,5 +14,14 @@
 , "background": {
     "service_worker": "background.js"
   }
-, "permissions": []
+, "permissions": ["tabs"]
+, "commands": {
+    "consolidate-pinned": {
+      "suggested_key": {
+        "default": "Ctrl+Shift+P",
+        "mac": "Command+Shift+P"
+      },
+      "description": "Consolidate all pinned tabs to the current window (escape hatch)"
+    }
+  }
 }
